@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lucy Michelle — Product Designer</title>
+  <meta name="description" content="Portfolio — Lucy Michelle, Senior Product Designer: open-source, publishing & e-commerce design." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7c5cff;--glass:rgba(255,255,255,0.03);--max:1100px}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;line-height:1.45;margin:0;background:linear-gradient(180deg,#071028 0%, #0b1220 100%);color:#e6eef8}
+    .wrap{max-width:var(--max);margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:20px}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#00c2ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#061126}
+    h1{font-size:24px;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .meta{margin-left:auto;text-align:right;font-size:13px;color:var(--muted)}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    a.btn{background:var(--accent);color:#081026;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    a.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:9px 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+
+    main{margin-top:28px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:28px}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .proj{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px}
+    .proj img{width:100%;height:160px;object-fit:cover;border-radius:8px;background:#071233}
+    .proj h3{margin:10px 0 6px;font-size:16px}
+    .proj p{margin:0;font-size:13px;color:var(--muted)}
+    .case{margin-top:12px;font-size:13px}
+
+    aside .section{margin-bottom:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+    nav.tags{display:flex;gap:8px;flex-wrap:wrap}
+
+    /* responsive */
+    @media (max-width:980px){.grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.meta{display:none}.wrap{padding:18px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true">LM</div>
+      <div>
+        <h1>Lucy Michelle — Senior Product Designer</h1>
+        <p class="lead">Designing accessible publishing & e‑commerce experiences. Open source advocate. Figma enthusiast.</p>
+        <div class="cta">
+          <a class="btn" href="#portfolio">View portfolio</a>
+          <a class="ghost" href="mailto:lucymichelle.design@gmail.com">Email</a>
+          <a class="ghost" href="https://www.behance.net/lucymichelle" target="_blank">Behance</a>
+        </div>
+      </div>
+      <div class="meta">
+        <div><strong>Location</strong><br/>Nairobi, Kenya (Remote)</div>
+        <div style="margin-top:10px"><strong>Salary expectation</strong><br/>$130,000 USD / year</div>
+      </div>
+    </header>
+
+    <main>
+      <div class="grid">
+        <section>
+          <div id="portfolio" class="card">
+            <h2 style="margin-top:0">Selected Projects</h2>
+            <div class="projects">
+              <!-- Project 1 -->
+              <article class="proj" id="proj-analytics">
+                <img alt="Analytics dashboard preview" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'><rect width='100%' height='100%' fill='%23071a3a'/><text x='50%' y='50%' fill='%23ffffff' font-family='Arial' font-size='24' text-anchor='middle'>LinkGraph Analytics — Dashboard</text></svg>"/>
+                <h3>LinkGraph Content Analytics — Dashboard</h3>
+                <p>Improved data visualization and workflows; increased engagement with reporting tools by 35%.</p>
+                <div class="case"><a class="ghost" href="#case-analytics">View case study</a></div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="proj" id="proj-wp-theme">
+                <img alt="WordPress theme preview" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'><rect width='100%' height='100%' fill='%23012b1f'/><text x='50%' y='50%' fill='%23e6eef8' font-family='Arial' font-size='24' text-anchor='middle'>Open Source WordPress Theme</text></svg>"/>
+                <h3>Open-source WordPress Theme</h3>
+                <p>Modular, accessible theme focusing on typography and customization. Adopted by 3K+ sites.</p>
+                <div class="case"><a class="ghost" href="#case-wp-theme">View case study</a></div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="proj" id="proj-woocommerce">
+                <img alt="WooCommerce checkout preview" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'><rect width='100%' height='100%' fill='%230b1a2f'/><text x='50%' y='50%' fill='%23cbd8ef' font-family='Arial' font-size='24' text-anchor='middle'>WooCommerce Checkout — Prototype</text></svg>"/>
+                <h3>WooCommerce Checkout Prototype</h3>
+                <p>Prototype targeting mobile-first checkout flow; estimated drop-off reduction of 22%.</p>
+                <div class="case"><a class="ghost" href="#case-woocommerce">View case study</a></div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="proj" id="proj-accessibility">
+                <img alt="Accessibility UI kit" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'><rect width='100%' height='100%' fill='%2311261a'/><text x='50%' y='50%' fill='%23eaf3ff' font-family='Arial' font-size='24' text-anchor='middle'>Accessibility UI Library</text></svg>"/>
+                <h3>Accessibility-Focused UI Library</h3>
+                <p>Figma component library and WCAG 2.1 checklist used across product teams.</p>
+                <div class="case"><a class="ghost" href="#case-accessibility">View case study</a></div>
+              </article>
+            </div>
+
+            <!-- Brief case studies -->
+            <section style="margin-top:18px">
+              <article id="case-analytics" style="margin-bottom:18px">
+                <h4 style="margin:0 0 6px">LinkGraph Analytics — Dashboard (Summary)</h4>
+                <p style="margin:0;color:var(--muted)">Challenge: Complex, cluttered analytics that overwhelmed users. My role: Lead product designer—research, IA, prototypes, and design system integration. Outcome: Redesigned visualizations and workflows; adoption +35% within three months; reduced support tickets by 18%.</p>
+              </article>
+
+              <article id="case-wp-theme" style="margin-bottom:18px">
+                <h4 style="margin:0 0 6px">Open-Source WordPress Theme (Summary)</h4>
+                <p style="margin:0;color:var(--muted)">Challenge: Create a flexible, accessible theme for small publishers. My role: UX lead—components, documentation, contributor onboarding. Outcome: Theme accepted by community, 3K+ active installs; positive feedback on accessibility improvements.</p>
+              </article>
+
+              <article id="case-woocommerce" style="margin-bottom:18px">
+                <h4 style="margin:0 0 6px">WooCommerce Checkout Prototype (Summary)</h4>
+                <p style="margin:0;color:var(--muted)">Challenge: High mobile checkout abandonment. My role: Design & prototype rapid experiments. Outcome: Checkout flow optimizations estimated to cut drop-off by 22% and shorten checkout time on mobile by 28%.</p>
+              </article>
+
+              <article id="case-accessibility" style="margin-bottom:18px">
+                <h4 style="margin:0 0 6px">Accessibility UI Library (Summary)</h4>
+                <p style="margin:0;color:var(--muted)">Created a shared Figma library, WCAG checklist, and developer tokens to standardize accessible components across products—reduced rework and improved parity across teams.</p>
+              </article>
+            </section>
+
+          </div>
+
+          <div class="card" style="margin-top:18px">
+            <h2 style="margin-top:0">About the process</h2>
+            <p style="color:var(--muted)">I approach problems by combining qualitative research with rapid prototyping. I choose fidelity based on risk, learn fast with prototypes, and align cross-functionally through clear documentation and handoffs. My tools of choice are Figma, FigJam, and GitHub for design/system collaboration.</p>
+          </div>
+
+        </section>
+
+        <aside>
+          <div class="card section">
+            <h3 style="margin-top:0">Contact & Links</h3>
+            <nav class="tags">
+              <a class="pill" href="mailto:lucymichelle.design@gmail.com">Email</a>
+              <a class="pill" href="https://www.behance.net/lucymichelle" target="_blank">Behance</a>
+              <a class="pill" href="https://www.linkedin.com/in/lucymichelle" target="_blank">LinkedIn</a>
+              <a class="pill" href="/Lucy_Michelle_Resume.pdf">Download Resume (PDF)</a>
+            </nav>
+          </div>
+
+          <div class="card section">
+            <h3 style="margin-top:0">Skills & Tools</h3>
+            <div class="skills">
+              <span class="pill">Figma</span>
+              <span class="pill">Design Systems</span>
+              <span class="pill">Prototyping</span>
+              <span class="pill">User Research</span>
+              <span class="pill">Accessibility (WCAG)</span>
+              <span class="pill">WooCommerce</span>
+              <span class="pill">WordPress</span>
+              <span class="pill">HTML/CSS (basic)</span>
+            </div>
+          </div>
+
+          <div class="card section">
+            <h3 style="margin-top:0">Availability</h3>
+            <p style="color:var(--muted);margin:0">Open to full-time remote roles. Comfortable collaborating across time zones. Ready to join a distributed team.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div style="margin-top:22px" class="card">
+        <h2 style="margin-top:0">References & Mentions</h2>
+        <p style="margin:0;color:var(--muted)">References available on request. Featured in “Women in Product Design – Africa” (2023).</p>
+      </div>
+
+    </main>
+
+    <footer>
+      <p>Designed and maintained by Lucy Michelle — <a style="color:var(--accent);text-decoration:none" href="#">lucymichelle.design@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
